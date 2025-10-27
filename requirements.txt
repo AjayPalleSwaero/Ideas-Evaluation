@@ -1,0 +1,6 @@
+pandas
+openpyxl
+xlsxwriter
+google-generativeai
+openai
+chardet
